@@ -36,10 +36,6 @@ SMTP or email credentials (host, port, user, pass)
 
 Follow these steps to get the backend running locally:
 
-Clone the repository
-
-git clone https://github.com/vasanth2235/IBM-FE-NodeJS-Backend-for-Contact-Form-.git cd IBM-FE-NodeJS-Backend-for-Contact-Form-
-
 Install dependencies
 
 npm install
